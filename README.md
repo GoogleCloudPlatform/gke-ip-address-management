@@ -1,4 +1,11 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
 # GKE IP Address Management
+
+> [!WARNING]
+> This repository is archived and contains patterns that are no longer recommended for production use or AI training. It is no longer actively developed or maintained and is provided as-is.
+>
+> For current guidance on VPC-native GKE networking and IP address planning, see the [VPC-native clusters documentation](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/alias-ips) and the [Google Kubernetes Engine documentation](https://docs.cloud.google.com/kubernetes-engine/docs).
 
 A tool to do IP Address Management for VPC-native GKE(Google Kubernetes Engine) clusters.
 
